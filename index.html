@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quảng Nam Travel - Xe Ghép & Bao Xe Tam Kỳ Đà Nẵng Hội An</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet" />
+  <style>
+    html { scroll-behavior: smooth; }
+    .hero-bg {
+      background: linear-gradient(135deg, rgba(15, 23, 42, 0.88), rgba(30, 58, 138, 0.82)),
+                  url('https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+    }
+    .pulse-ring {
+      animation: pulse-ring 1.8s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
+    }
+    @keyframes pulse-ring {
+      0% { transform: scale(0.92); opacity: 0.8; }
+      70% { transform: scale(1.25); opacity: 0; }
+      100% { transform: scale(0.92); opacity: 0; }
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur shadow-sm border-b border-slate-100">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2.5">
+        <div class="w-10 h-10 rounded-xl bg-blue-900 text-amber-400 flex items-center justify-center shadow">
+          <i class="fa-solid fa-car-side text-lg"></i>
+        </div>
+        <div class="leading-tight">
+          <span class="block font-extrabold text-blue-900 text-lg tracking-tight">QUẢNG NAM TRAVEL</span>
+          <span class="block text-xs text-slate-500 font-medium">Tam Kỳ ↔ Đà Nẵng – Hội An</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6 text-sm font-semibold text-slate-700">
+        <a href="#tuyen-duong" class="hover:text-blue-900 transition">Tuyến đường</a>
+        <a href="#bang-gia" class="hover:text-blue-900 transition">Bảng giá</a>
+        <a href="#uu-diem" class="hover:text-blue-900 transition">Ưu điểm</a>
+        <a href="#quy-trinh" class="hover:text-blue-900 transition">Quy trình</a>
+      </nav>
+
+      <a href="tel:0332895995" class="inline-flex items-center gap-2 bg-amber-500 hover:bg-amber-600 text-slate-900 font-bold text-sm px-4 py-2.5 rounded-full shadow-md transition">
+        <i class="fa-solid fa-phone-volume"></i>
+        <span>0332.895.995</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section & Booking Form -->
+  <section class="hero-bg text-white py-12 md:py-20">
+    <div class="max-w-6xl mx-auto px-4 grid lg:grid-cols-12 gap-10 items-center">
+      <!-- Left Content -->
+      <div class="lg:col-span-7 space-y-6">
+        <div class="inline-flex items-center gap-2 bg-white/10 border border-white/20 rounded-full px-4 py-1.5 text-sm font-medium text-amber-300">
+          <i class="fa-solid fa-shield-halved"></i>
+          <span>Đưa đón tận nơi • Đúng giờ • Giá trọn gói không phát sinh</span>
+        </div>
+
+        <h1 class="text-3xl md:text-5xl font-extrabold leading-tight">
+          Xe Ghép & Bao Xe<br />
+          <span class="text-amber-400">Tam Kỳ ↔ Đà Nẵng – Hội An</span>
+        </h1>
+
+        <p class="text-slate-200 text-base md:text-lg max-w-xl leading-relaxed">
+          Chuyên phục vụ đưa đón tận nhà, sân bay, nhà ga, bệnh viện 24/7 với dàn xe 4 – 7 – 16 chỗ đời mới, sạch sẽ, tài xế rành đường và nhiệt tình.
+        </p>
+
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 pt-2">
+          <div class="bg-white/10 backdrop-blur border border-white/15 rounded-xl p-4">
+            <div class="text-amber-400 font-extrabold text-xl">100.000đ</div>
+            <div class="text-xs text-slate-200 mt-1">Xe ghép đồng giá / ghế</div>
+          </div>
+          <div class="bg-white/10 backdrop-blur border border-white/15 rounded-xl p-4">
+            <div class="text-amber-400 font-extrabold text-xl">400.000đ</div>
+            <div class="text-xs text-slate-200 mt-1">Bao xe Tam Kỳ ↔ ĐN</div>
+          </div>
+          <div class="bg-white/10 backdrop-blur border border-white/15 rounded-xl p-4 col-span-2 sm:col-span-1">
+            <div class="text-amber-400 font-extrabold text-xl">24/7</div>
+            <div class="text-xs text-slate-200 mt-1">Phục vụ kể cả lễ Tết</div>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap gap-3 pt-2">
+          <a href="tel:0332895995" class="inline-flex items-center gap-2 bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold px-6 py-3.5 rounded-xl shadow-lg transition">
+            <i class="fa-solid fa-phone"></i> Gọi ngay: 0332.895.995
+          </a>
+          <a href="https://zalo.me/0332895995" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-700 text-white font-bold px-6 py-3.5 rounded-xl shadow-lg transition">
+            <i class="fa-solid fa-comment-dots"></i> Chat Zalo nhanh
+          </a>
+        </div>
+      </div>
+
+      <!-- Right Booking Form -->
+      <div class="lg:col-span-5">
+        <div class="bg-white text-slate-800 rounded-2xl shadow-2xl p-6 md:p-7 border border-slate-100">
+          <div class="flex items-center justify-between mb-5">
+            <div>
+              <h2 class="text-xl font-extrabold text-blue-900">Đặt Xe Nhanh</h2>
+              <p class="text-xs text-slate-500 mt-0.5">Tự động gửi thông tin qua Zalo 0332.895.995</p>
+            </div>
+            <span class="bg-emerald-100 text-emerald-700 text-xs font-bold px-2.5 py-1 rounded-full">Trực tuyến</span>
+          </div>
+
+          <form id="bookingForm" onsubmit="sendBookingToZalo(event)" class="space-y-4">
+            <div>
+              <label for="route" class="block text-xs font-bold text-slate-600 uppercase mb-1">Tuyến đường</label>
+              <select id="route" onchange="calculatePrice()" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm font-medium focus:ring-2 focus:ring-blue-900 focus:border-blue-900 outline-none bg-slate-50">
+                <option value="Tam Kỳ ↔ Đà Nẵng">Tam Kỳ ↔ Đà Nẵng</option>
+                <option value="Tam Kỳ ↔ Hội An">Tam Kỳ ↔ Hội An</option>
+                <option value="Hội An ↔ Đà Nẵng">Hội An ↔ Đà Nẵng</option>
+              </select>
+            </div>
+
+            <div class="grid grid-cols-2 gap-3">
+              <div>
+                <label for="serviceType" class="block text-xs font-bold text-slate-600 uppercase mb-1">Hình thức</label>
+                <select id="serviceType" onchange="calculatePrice()" class="w-full rounded-xl border border-slate-300 px-3 py-2.5 text-sm font-medium focus:ring-2 focus:ring-blue-900 outline-none bg-slate-50">
+                  <option value="Xe ghép">Xe ghép (theo ghế)</option>
+                  <option value="Bao xe 4 chỗ">Bao xe 4 chỗ</option>
+                  <option value="Bao xe 7 chỗ">Bao xe 7 chỗ</option>
+                </select>
+              </div>
+              <div id="seatWrapper">
+                <label for="seatCount" class="block text-xs font-bold text-slate-600 uppercase mb-1">Số ghế</label>
+                <select id="seatCount" onchange="calculatePrice()" class="w-full rounded-xl border border-slate-300 px-3 py-2.5 text-sm font-medium focus:ring-2 focus:ring-blue-900 outline-none bg-slate-50">
+                  <option value="1">1 ghế</option>
+                  <option value="2">2 ghế</option>
+                  <option value="3">3 ghế</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-3">
+              <div>
+                <label for="pickupDate" class="block text-xs font-bold text-slate-600 uppercase mb-1">Ngày đi</label>
+                <input type="date" id="pickupDate" class="w-full rounded-xl border border-slate-300 px-3 py-2.5 text-sm focus:ring-2 focus:ring-blue-900 outline-none bg-slate-50" required />
+              </div>
+              <div>
+                <label for="pickupTime" class="block text-xs font-bold text-slate-600 uppercase mb-1">Giờ đón</label>
+                <input type="time" id="pickupTime" class="w-full rounded-xl border border-slate-300 px-3 py-2.5 text-sm focus:ring-2 focus:ring-blue-900 outline-none bg-slate-50" required />
+              </div>
+            </div>
+
+            <div>
+              <label for="customerPhone" class="block text-xs font-bold text-slate-600 uppercase mb-1">Số điện thoại của bạn</label>
+              <input type="tel" id="customerPhone" placeholder="Ví dụ: 0987.xxx.xxx" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:ring-2 focus:ring-blue-900 outline-none bg-slate-50" required />
+            </div>
+
+            <div>
+              <label for="pickupAddress" class="block text-xs font-bold text-slate-600 uppercase mb-1">Điểm đón & ghi chú (tùy chọn)</label>
+              <input type="text" id="pickupAddress" placeholder="Số nhà, phường/xã, hoặc chuyến bay..." class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:ring-2 focus:ring-blue-900 outline-none bg-slate-50" />
+            </div>
+
+            <div class="bg-blue-50 border border-blue-100 rounded-xl px-4 py-3 flex items-center justify-between">
+              <span class="text-sm font-semibold text-blue-900">Giá dự kiến:</span>
+              <span id="estimatedPrice" class="text-xl font-extrabold text-amber-600">100.000đ</span>
+            </div>
+
+            <button type="submit" class="w-full bg-blue-900 hover:bg-blue-800 text-white font-bold py-3.5 rounded-xl shadow-lg transition flex items-center justify-center gap-2 text-base">
+              <i class="fa-solid fa-paper-plane"></i>
+              <span>Gửi đặt xe qua Zalo</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Popular Routes Cards -->
+  <section id="tuyen-duong" class="py-14 max-w-6xl mx-auto px-4">
+    <div class="text-center max-w-2xl mx-auto mb-10">
+      <span class="text-amber-600 font-bold text-sm uppercase tracking-wider">Tuyến hoạt động chính</span>
+      <h2 class="text-2xl md:text-3xl font-extrabold text-blue-900 mt-1">Đưa Đón Tận Nơi Các Tuyến</h2>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-6">
+      <!-- Route 1 -->
+      <div class="bg-white rounded-2xl shadow-sm hover:shadow-lg border border-slate-100 p-6 transition">
+        <div class="w-12 h-12 rounded-xl bg-blue-100 text-blue-900 flex items-center justify-center text-xl mb-4">
+          <i class="fa-solid fa-route"></i>
+        </div>
+        <h3 class="text-lg font-extrabold text-blue-900">Tam Kỳ ↔ Đà Nẵng</h3>
+        <p class="text-sm text-slate-600 mt-2">Đón tận nơi TP. Tam Kỳ đến Sân bay Đà Nẵng, Ga Đà Nẵng, Bệnh viện, Trung tâm TP.</p>
+        <div class="mt-4 pt-4 border-t border-slate-100 space-y-1.5 text-sm">
+          <div class="flex justify-between"><span>Xe ghép:</span><strong class="text-amber-600">100.000đ / ghế</strong></div>
+          <div class="flex justify-between"><span>Bao xe 4 chỗ:</span><strong class="text-blue-900">400.000đ</strong></div>
+        </div>
+      </div>
+
+      <!-- Route 2 -->
+      <div class="bg-white rounded-2xl shadow-sm hover:shadow-lg border border-slate-100 p-6 transition">
+        <div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center text-xl mb-4">
+          <i class="fa-solid fa-city"></i>
+        </div>
+        <h3 class="text-lg font-extrabold text-blue-900">Tam Kỳ ↔ Hội An</h3>
+        <p class="text-sm text-slate-600 mt-2">Kết nối nhanh chóng TP. Tam Kỳ đi Phố cổ Hội An, các khu resort ven biển Cửa Đại, An Bàng.</p>
+        <div class="mt-4 pt-4 border-t border-slate-100 space-y-1.5 text-sm">
+          <div class="flex justify-between"><span>Xe ghép:</span><strong class="text-amber-600">100.000đ / ghế</strong></div>
+          <div class="flex justify-between"><span>Bao xe 4 chỗ:</span><strong class="text-blue-900">350.000đ</strong></div>
+        </div>
+      </div>
+
+      <!-- Route 3 -->
+      <div class="bg-white rounded-2xl shadow-sm hover:shadow-lg border border-slate-100 p-6 transition">
+        <div class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center text-xl mb-4">
+          <i class="fa-solid fa-plane-departure"></i>
+        </div>
+        <h3 class="text-lg font-extrabold text-blue-900">Hội An ↔ Đà Nẵng</h3>
+        <p class="text-sm text-slate-600 mt-2">Đưa đón sân bay Đà Nẵng, Bà Nà Hills, trung tâm thành phố đi thẳng về khách sạn tại Hội An.</p>
+        <div class="mt-4 pt-4 border-t border-slate-100 space-y-1.5 text-sm">
+          <div class="flex justify-between"><span>Xe ghép:</span><strong class="text-amber-600">100.000đ / ghế</strong></div>
+          <div class="flex justify-between"><span>Bao xe 4 chỗ:</span><strong class="text-blue-900">250.000đ</strong></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Price Table Tabs -->
+  <section id="bang-gia" class="py-14 bg-white border-y border-slate-100">
+    <div class="max-w-4xl mx-auto px-4">
+      <div class="text-center mb-8">
+        <span class="text-amber-600 font-bold text-sm uppercase tracking-wider">Minh bạch – Trọn gói</span>
+        <h2 class="text-2xl md:text-3xl font-extrabold text-blue-900 mt-1">Bảng Giá Tham Khảo</h2>
+      </div>
+
+      <div class="flex justify-center mb-6">
+        <div class="inline-flex bg-slate-100 p-1.5 rounded-xl">
+          <button id="tabGhep" onclick="switchTab('ghep')" class="px-6 py-2.5 rounded-lg text-sm font-bold bg-blue-900 text-white shadow transition">
+            Xe Ghép (Theo Ghế)
+          </button>
+          <button id="tabBao" onclick="switchTab('bao')" class="px-6 py-2.5 rounded-lg text-sm font-bold text-slate-600 hover:text-blue-900 transition">
+            Bao Xe Trọn Gói
+          </button>
+        </div>
+      </div>
+
+      <!-- Tab Xe Ghép -->
+      <div id="contentGhep" class="overflow-hidden rounded-2xl border border-slate-200 shadow-sm">
+        <table class="w-full text-left border-collapse text-sm md:text-base">
+          <thead class="bg-blue-900 text-white">
+            <tr>
+              <th class="py-3.5 px-4 font-bold">Tuyến đường</th>
+              <th class="py-3.5 px-4 font-bold text-right">Giá / ghế</th>
+              <th class="py-3.5 px-4 font-bold text-center hidden sm:table-cell">Ghi chú</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-200 bg-white">
+            <tr>
+              <td class="py-4 px-4 font-semibold text-slate-800">Tam Kỳ ↔ Đà Nẵng</td>
+              <td class="py-4 px-4 font-extrabold text-amber-600 text-right">100.000đ</td>
+              <td class="py-4 px-4 text-center text-slate-500 text-xs hidden sm:table-cell">Đón trả tận nơi nội thành</td>
+            </tr>
+            <tr class="bg-slate-50">
+              <td class="py-4 px-4 font-semibold text-slate-800">Tam Kỳ ↔ Hội An</td>
+              <td class="py-4 px-4 font-extrabold text-amber-600 text-right">100.000đ</td>
+              <td class="py-4 px-4 text-center text-slate-500 text-xs hidden sm:table-cell">Đón trả tận nơi nội thành</td>
+            </tr>
+            <tr>
+              <td class="py-4 px-4 font-semibold text-slate-800">Hội An ↔ Đà Nẵng</td>
+              <td class="py-4 px-4 font-extrabold text-amber-600 text-right">100.000đ</td>
+              <td class="py-4 px-4 text-center text-slate-500 text-xs hidden sm:table-cell">Đón trả tận nơi nội thành</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Tab Bao Xe -->
+      <div id="contentBao" class="hidden overflow-hidden rounded-2xl border border-slate-200 shadow-sm">
+        <table class="w-full text-left border-collapse text-sm md:text-base">
+          <thead class="bg-blue-900 text-white">
+            <tr>
+              <th class="py-3.5 px-4 font-bold">Tuyến đường</th>
+              <th class="py-3.5 px-4 font-bold text-right">Bao 4 chỗ</th>
+              <th class="py-3.5 px-4 font-bold text-right">Bao 7 chỗ</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-200 bg-white">
+            <tr>
+              <td class="py-4 px-4 font-semibold text-slate-800">Tam Kỳ ↔ Đà Nẵng</td>
+              <td class="py-4 px-4 font-extrabold text-blue-900 text-right">400.000đ</td>
+              <td class="py-4 px-4 font-extrabold text-amber-600 text-right">550.000đ</td>
+            </tr>
+            <tr class="bg-slate-50">
+              <td class="py-4 px-4 font-semibold text-slate-800">Tam Kỳ ↔ Hội An</td>
+              <td class="py-4 px-4 font-extrabold text-blue-900 text-right">350.000đ</td>
+              <td class="py-4 px-4 font-extrabold text-amber-600 text-right">450.000đ</td>
+            </tr>
+            <tr>
+              <td class="py-4 px-4 font-semibold text-slate-800">Hội An ↔ Đà Nẵng</td>
+              <td class="py-4 px-4 font-extrabold text-blue-900 text-right">250.000đ</td>
+              <td class="py-4 px-4 font-extrabold text-amber-600 text-right">350.000đ</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="text-xs text-slate-500 text-center mt-4">* Giá đã bao gồm phí cầu đường, sân bay. Các điểm vùng xa hoặc lễ Tết vui lòng liên hệ trực tiếp 0332.895.995 để báo giá tốt nhất.</p>
+    </div>
+  </section>
+
+  <!-- Advantages -->
+  <section id="uu-diem" class="py-14 max-w-6xl mx-auto px-4">
+    <div class="text-center mb-10">
+      <h2 class="text-2xl md:text-3xl font-extrabold text-blue-900">Vì Sao Chọn Chúng Tôi?</h2>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm text-center">
+        <div class="w-12 h-12 mx-auto rounded-full bg-blue-50 text-blue-900 flex items-center justify-center text-xl mb-3"><i class="fa-solid fa-house-user"></i></div>
+        <h3 class="font-bold text-slate-800">Đón Trả Tận Nơi</h3>
+        <p class="text-xs text-slate-500 mt-1.5">Không phải ra bến xe, không trung chuyển, đi thẳng tới địa chỉ yêu cầu.</p>
+      </div>
+      <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm text-center">
+        <div class="w-12 h-12 mx-auto rounded-full bg-amber-50 text-amber-600 flex items-center justify-center text-xl mb-3"><i class="fa-solid fa-clock"></i></div>
+        <h3 class="font-bold text-slate-800">Đúng Giờ Tuyệt Đối</h3>
+        <p class="text-xs text-slate-500 mt-1.5">Chủ động sắp xếp lộ trình sớm, đảm bảo không trễ chuyến bay hay lịch khám bệnh.</p>
+      </div>
+      <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm text-center">
+        <div class="w-12 h-12 mx-auto rounded-full bg-emerald-50 text-emerald-600 flex items-center justify-center text-xl mb-3"><i class="fa-solid fa-hand-holding-dollar"></i></div>
+        <h3 class="font-bold text-slate-800">Giá Trọn Gói Rõ Ràng</h3>
+        <p class="text-xs text-slate-500 mt-1.5">Báo giá trước khi đi, cam kết không thu thêm phí ẩn dọc đường.</p>
+      </div>
+      <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm text-center">
+        <div class="w-12 h-12 mx-auto rounded-full bg-indigo-50 text-indigo-600 flex items-center justify-center text-xl mb-3"><i class="fa-solid fa-spray-can-sparkles"></i></div>
+        <h3 class="font-bold text-slate-800">Xe Sạch Sẽ Đời Mới</h3>
+        <p class="text-xs text-slate-500 mt-1.5">Xe luôn được vệ sinh sạch sẽ, máy lạnh mát, không mùi, tài xế lái xe êm ái.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process Steps -->
+  <section id="quy-trinh" class="py-14 bg-blue-900 text-white">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="text-center mb-10">
+        <h2 class="text-2xl md:text-3xl font-extrabold">Quy Trình Đặt Xe 4 Bước Đơn Giản</h2>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="bg-white/10 rounded-2xl p-6 border border-white/10">
+          <div class="w-9 h-9 rounded-full bg-amber-400 text-slate-950 font-extrabold flex items-center justify-center mb-3">1</div>
+          <h3 class="font-bold text-lg">Gửi Yêu Cầu</h3>
+          <p class="text-sm text-slate-200 mt-1">Điền form gửi qua Zalo hoặc gọi trực tiếp 0332.895.995.</p>
+        </div>
+        <div class="bg-white/10 rounded-2xl p-6 border border-white/10">
+          <div class="w-9 h-9 rounded-full bg-amber-400 text-slate-950 font-extrabold flex items-center justify-center mb-3">2</div>
+          <h3 class="font-bold text-lg">Xác Nhận Xe</h3>
+          <p class="text-sm text-slate-200 mt-1">Nhà xe báo giá chính xác, gửi biển số và giờ đón cụ thể.</p>
+        </div>
+        <div class="bg-white/10 rounded-2xl p-6 border border-white/10">
+          <div class="w-9 h-9 rounded-full bg-amber-400 text-slate-950 font-extrabold flex items-center justify-center mb-3">3</div>
+          <h3 class="font-bold text-lg">Đón Tận Nơi</h3>
+          <p class="text-sm text-slate-200 mt-1">Tài xế chủ động gọi trước 10–15 phút và đón đúng điểm hẹn.</p>
+        </div>
+        <div class="bg-white/10 rounded-2xl p-6 border border-white/10">
+          <div class="w-9 h-9 rounded-full bg-amber-400 text-slate-950 font-extrabold flex items-center justify-center mb-3">4</div>
+          <h3 class="font-bold text-lg">Thanh Toán</h3>
+          <p class="text-sm text-slate-200 mt-1">Đến nơi an toàn rồi mới thanh toán bằng tiền mặt hoặc chuyển khoản.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-slate-900 text-slate-300 py-10">
+    <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-3 gap-8">
+      <div>
+        <h3 class="text-white font-extrabold text-lg">QUẢNG NAM TRAVEL</h3>
+        <p class="text-sm text-slate-400 mt-2">Dịch vụ xe ghép, bao xe trọn gói đưa đón tận nơi uy tín hàng đầu tuyến Tam Kỳ – Hội An – Đà Nẵng.</p>
+      </div>
+      <div>
+        <h4 class="text-white font-bold mb-3">Liên hệ đặt xe</h4>
+        <ul class="space-y-2 text-sm">
+          <li><i class="fa-solid fa-phone text-amber-400 w-5"></i> Hotline: <a href="tel:0332895995" class="text-white font-bold hover:text-amber-400">0332.895.995</a></li>
+          <li><i class="fa-solid fa-comment-dots text-blue-400 w-5"></i> Zalo: <a href="https://zalo.me/0332895995" target="_blank" class="text-white font-bold hover:text-blue-400">0332.895.995</a></li>
+          <li><i class="fa-solid fa-clock text-emerald-400 w-5"></i> Hoạt động: 24/7 (Kể cả cuối tuần, lễ Tết)</li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-white font-bold mb-3">Tuyến phục vụ chính</h4>
+        <ul class="space-y-1.5 text-sm text-slate-400">
+          <li>• Xe ghép Tam Kỳ ↔ Đà Nẵng (100K)</li>
+          <li>• Bao xe 4 chỗ Tam Kỳ ↔ Đà Nẵng (400K)</li>
+          <li>• Bao xe 4 chỗ Tam Kỳ ↔ Hội An (350K)</li>
+          <li>• Bao xe 4 chỗ Hội An ↔ Đà Nẵng (250K)</li>
+        </ul>
+      </div>
+    </div>
+    <div class="max-w-6xl mx-auto px-4 mt-8 pt-6 border-t border-slate-800 text-center text-xs text-slate-500">
+      © 2026 Quảng Nam Travel. Hotline đặt xe: 0332.895.995.
+    </div>
+  </footer>
+
+  <!-- Floating Call & Zalo Buttons -->
+  <div class="fixed bottom-5 right-5 z-50 flex flex-col gap-3">
+    <a href="https://zalo.me/0332895995" target="_blank" rel="noopener noreferrer" aria-label="Chat Zalo" class="w-14 h-14 rounded-full bg-blue-600 hover:bg-blue-700 text-white shadow-xl flex items-center justify-center font-extrabold text-xs tracking-tight transition">
+      Zalo
+    </a>
+    <a href="tel:0332895995" aria-label="Gọi ngay" class="relative w-14 h-14 rounded-full bg-amber-500 hover:bg-amber-600 text-slate-950 shadow-xl flex items-center justify-center text-xl transition">
+      <span class="pulse-ring absolute inset-0 rounded-full bg-amber-400"></span>
+      <i class="fa-solid fa-phone relative z-10"></i>
+    </a>
+  </div>
+
+  <!-- Confirmation Modal -->
+  <div id="zaloModal" class="hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-md w-full p-6 shadow-2xl space-y-4">
+      <div class="flex items-center gap-3 text-emerald-600">
+        <div class="w-11 h-11 rounded-full bg-emerald-100 flex items-center justify-center text-xl">
+          <i class="fa-solid fa-check"></i>
+        </div>
+        <div>
+          <h3 class="font-extrabold text-slate-900 text-lg">Đã soạn đơn đặt xe!</h3>
+          <p class="text-xs text-slate-500">Nội dung đã được sao chép sẵn</p>
+        </div>
+      </div>
+
+      <div id="modalPreview" class="bg-slate-50 border border-slate-200 rounded-xl p-3.5 text-sm text-slate-700 whitespace-pre-line font-medium"></div>
+
+      <p class="text-xs text-slate-500">
+        Nếu Zalo trên điện thoại chưa tự điền chữ, bạn chỉ cần <strong>chạm giữ → Dán (Paste) → Gửi</strong> cho số <strong>0332.895.995</strong>.
+      </p>
+
+      <div class="flex gap-3 pt-1">
+        <button onclick="closeModal()" class="flex-1 py-2.5 rounded-xl border border-slate-300 font-bold text-sm text-slate-700 hover:bg-slate-50">
+          Đóng
+        </button>
+        <a id="modalZaloLink" href="https://zalo.me/0332895995" target="_blank" rel="noopener noreferrer" onclick="closeModal()" class="flex-1 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm text-center shadow">
+          Mở Zalo gửi ngay
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const now = new Date();
+      const yyyy = now.getFullYear();
+      const mm = String(now.getMonth() + 1).padStart(2, '0');
+      const dd = String(now.getDate()).padStart(2, '0');
+      document.getElementById('pickupDate').value = `${yyyy}-${mm}-${dd}`;
+
+      const nextHour = String((now.getHours() + 1) % 24).padStart(2, '0');
+      document.getElementById('pickupTime').value = `${nextHour}:00`;
+      calculatePrice();
+    });
+
+    const charterPrices = {
+      'Tam Kỳ ↔ Đà Nẵng': { 'Bao xe 4 chỗ': 400000, 'Bao xe 7 chỗ': 550000 },
+      'Tam Kỳ ↔ Hội An': { 'Bao xe 4 chỗ': 350000, 'Bao xe 7 chỗ': 450000 },
+      'Hội An ↔ Đà Nẵng': { 'Bao xe 4 chỗ': 250000, 'Bao xe 7 chỗ': 350000 }
+    };
+
+    function formatVND(amount) {
+      return amount.toLocaleString('vi-VN') + 'đ';
+    }
+
+    function calculatePrice() {
+      const route = document.getElementById('route').value;
+      const serviceType = document.getElementById('serviceType').value;
+      const seatWrapper = document.getElementById('seatWrapper');
+      const seatCount = parseInt(document.getElementById('seatCount').value, 10) || 1;
+      let total = 0;
+
+      if (serviceType === 'Xe ghép') {
+        seatWrapper.classList.remove('opacity-40', 'pointer-events-none');
+        total = seatCount * 100000;
+      } else {
+        seatWrapper.classList.add('opacity-40', 'pointer-events-none');
+        total = charterPrices[route][serviceType] || 0;
+      }
+
+      document.getElementById('estimatedPrice').innerText = formatVND(total);
+    }
+
+    function switchTab(tab) {
+      const tabGhep = document.getElementById('tabGhep');
+      const tabBao = document.getElementById('tabBao');
+      const contentGhep = document.getElementById('contentGhep');
+      const contentBao = document.getElementById('contentBao');
+
+      if (tab === 'ghep') {
+        tabGhep.className = 'px-6 py-2.5 rounded-lg text-sm font-bold bg-blue-900 text-white shadow transition';
+        tabBao.className = 'px-6 py-2.5 rounded-lg text-sm font-bold text-slate-600 hover:text-blue-900 transition';
+        contentGhep.classList.remove('hidden');
+        contentBao.classList.add('hidden');
+      } else {
+        tabBao.className = 'px-6 py-2.5 rounded-lg text-sm font-bold bg-blue-900 text-white shadow transition';
+        tabGhep.className = 'px-6 py-2.5 rounded-lg text-sm font-bold text-slate-600 hover:text-blue-900 transition';
+        contentBao.classList.remove('hidden');
+        contentGhep.classList.add('hidden');
+      }
+    }
+
+    function sendBookingToZalo(event) {
+      event.preventDefault();
+
+      const route = document.getElementById('route').value;
+      const serviceType = document.getElementById('serviceType').value;
+      const seatCount = document.getElementById('seatCount').value;
+      const pickupDate = document.getElementById('pickupDate').value;
+      const pickupTime = document.getElementById('pickupTime').value;
+      const phone = document.getElementById('customerPhone').value.trim();
+      const address = document.getElementById('pickupAddress').value.trim();
+      const priceText = document.getElementById('estimatedPrice').innerText;
+
+      const serviceDetail = serviceType === 'Xe ghép' ? `${serviceType} (${seatCount} ghế)` : serviceType;
+
+      const message =
+        `Xin chào! Tôi muốn đặt xe:
+` +
+        `• Tuyến: ${route}
+` +
+        `• Hình thức: ${serviceDetail}
+` +
+        `• Thời gian đón: ${pickupTime}, ngày ${pickupDate}
+` +
+        `• SĐT liên hệ: ${phone}
+` +
+        (address ? `• Điểm đón/Ghi chú: ${address}
+` : '') +
+        `• Giá dự kiến: ${priceText}`;
+
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(message).catch(() => {});
+      }
+
+      const zaloUrl = `https://zalo.me/0332895995?text=${encodeURIComponent(message)}`;
+      document.getElementById('modalPreview').innerText = message;
+      document.getElementById('modalZaloLink').href = zaloUrl;
+      document.getElementById('zaloModal').classList.remove('hidden');
+    }
+
+    function closeModal() {
+      document.getElementById('zaloModal').classList.add('hidden');
+    }
+  </script>
+</body>
+</html>
